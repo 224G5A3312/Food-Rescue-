@@ -1,1 +1,1 @@
-# Food-Rescue
+# Food Rescue
